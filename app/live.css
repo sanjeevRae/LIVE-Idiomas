@@ -305,3 +305,6 @@ main{padding-top:77px}
 .articleImg{margin-left:0;margin-right:0}
 .articleImg{margin-left:auto;margin-right:auto}
 .prose{max-width:860px;margin:0 auto}
+.aos{opacity:0;transform:translateY(18px);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1)}
+.aos-in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.aos{opacity:1;transform:none;transition:none}}
