@@ -286,3 +286,4 @@ main{padding-top:77px}
 .langToggle button:hover{color:#2A3EF4}
 .langToggle button.langOn{background:#2A3EF4;color:#fff;box-shadow:0 2px 8px rgba(42,62,244,.35)}
 .langToggle button{font-weight:500}
+.langToggle button{padding:5px 14px;font-size:13.5px}
