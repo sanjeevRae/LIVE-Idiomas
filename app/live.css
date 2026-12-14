@@ -300,3 +300,5 @@ main{padding-top:77px}
 @media(max-width:900px){.innerHeroBg{object-position:center 18%}.innerHeroImg::after{background:linear-gradient(180deg,rgba(16,27,77,.55),rgba(16,27,77,.82))}}
 .blogImg{object-position:center 18%}
 .articleImg{object-position:center 18%}
+.articleImg{max-width:860px;height:460px;margin-left:auto;margin-right:auto;object-position:center 25%}
+@media(max-width:900px){.articleImg{height:320px}}
