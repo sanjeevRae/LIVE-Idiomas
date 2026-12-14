@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
+import {useLocale} from '../i18n';
 
 export const WA='https://wa.me/5561983113011';
 export function Logo(){
@@ -19,6 +20,7 @@ const NAV_ICONS=[
  <svg key="i" width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/></svg>,
 ];
 export function SiteHeader({active=''}:{active?:string}){
+ const {locale,setLocale}=useLocale();
  const [expanded,setExpanded]=useState(false); const [hover,setHover]=useState(-1);
  const [menu,setMenu]=useState(false);
  const [navState,setNavState]=useState('top');
@@ -39,7 +41,7 @@ export function SiteHeader({active=''}:{active?:string}){
        {n.subs.length>0&&<div className="navSubs">{n.subs.map(([s,h],j)=><a key={s} href={h}>{i===0&&NAV_ICONS[j]}<span>{s}</span></a>)}</div>}
      </div>)}
      <div className="headerCta">
-       <span className="langToggle" aria-label="Idioma"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" strokeWidth="1.7"/></svg><b>PT</b><i>|</i>EN</span>
+       <span className="langToggle" aria-label="Idioma" onClick={()=>setLocale(locale==='en'?'pt':'en')} style={{cursor:'pointer'}} title="PT / EN"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" strokeWidth="1.7"/></svg><b>PT</b><i>|</i>EN</span>
        <a className="btn solid" href={WA} target="_blank" rel="noreferrer">AULA EXPERIMENTAL <span>→</span></a>
      </div>
     </nav>
