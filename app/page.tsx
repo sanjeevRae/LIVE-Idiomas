@@ -1,6 +1,6 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
-import {SiteHeader,SiteFooter,ChatBubble,Reveal,Faq,WA} from './components/chrome';
+import {SiteHeader,SiteFooter,Reveal,Faq,WA} from './components/chrome';
 
 // TODO (image phase): hero image and dark-panel video are temporary placeholders from the design base.
 const HERO='/images/ig-thumb.png';
@@ -207,6 +207,6 @@ export default function Page(){
   </section>
 
   <SiteFooter/>
-  <ChatBubble/>
+  
  </main>;
 }

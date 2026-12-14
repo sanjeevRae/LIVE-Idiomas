@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero,Faq,WA} from '../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero,Faq,WA} from '../components/chrome';
 export const metadata={title:'Portuguese for Foreigners | LIVE Idiomas',description:'Private Portuguese lessons for foreigners, expats and diplomats in Brazil.'};
 export default function Page(){return <main>
  <SiteHeader active="Cursos"/>
@@ -13,5 +13,5 @@ export default function Page(){return <main>
   <h2 style={{fontSize:36,fontWeight:400,margin:'72px 0 28px'}}>Perguntas frequentes</h2>
   <Faq/>
  </div>
- <SiteFooter/><ChatBubble/>
+ <SiteFooter/>
 </main>;}

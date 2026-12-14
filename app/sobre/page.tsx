@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero,WA} from '../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero,WA} from '../components/chrome';
 export const metadata={title:'Sobre | LIVE Idiomas',description:'Fundada em 2016, em Brasília. Ensino de idiomas inovador, com participação ativa do aluno desde a primeira aula.'};
 export default function Page(){return <main>
  <SiteHeader active="Sobre nós"/>
@@ -25,5 +25,5 @@ export default function Page(){return <main>
     <a className="btn outline dark" href="/cursos">VER CURSOS <span>◆</span></a>
   </div>
  </div>
- <SiteFooter/><ChatBubble/>
+ <SiteFooter/>
 </main>;}

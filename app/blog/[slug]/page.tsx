@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero,WA} from '../../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero,WA} from '../../components/chrome';
 import {POSTS} from '../../blog-data';
 import {notFound} from 'next/navigation';
 export function generateStaticParams(){return POSTS.map(p=>({slug:p.slug}));}
@@ -19,6 +19,6 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
      <a className="btn outline dark" href="/blog">TODOS OS ARTIGOS <span>◆</span></a>
    </div>
   </div>
-  <SiteFooter/><ChatBubble/>
+  <SiteFooter/>
  </main>;
 }

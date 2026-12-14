@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero} from '../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero} from '../components/chrome';
 import {POSTS} from '../blog-data';
 export const metadata={title:'Blog | LIVE Idiomas',description:'Artigos sobre aprendizado de idiomas, imersão controlada e português para estrangeiros.'};
 export default function Page(){return <main>
@@ -11,5 +11,5 @@ export default function Page(){return <main>
     <span className="blogMeta" style={{marginTop:20,color:'var(--orange)'}}>LER ARTIGO ↗</span>
   </a>)}
  </div></div>
- <SiteFooter/><ChatBubble/>
+ <SiteFooter/>
 </main>;}

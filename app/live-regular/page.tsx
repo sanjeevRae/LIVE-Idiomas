@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero,Faq,WA} from '../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero,Faq,WA} from '../components/chrome';
 export const metadata={title:'LIVE Regular | LIVE Idiomas',description:'Aulas de inglês online ao vivo em turmas, pelo Google Meet. 1x2h ou 2x1h por semana.'};
 export default function Page(){return <main>
  <SiteHeader active="Cursos"/>
@@ -13,5 +13,5 @@ export default function Page(){return <main>
   <h2 style={{fontSize:36,fontWeight:400,margin:'72px 0 28px'}}>Perguntas frequentes</h2>
   <Faq/>
  </div>
- <SiteFooter/><ChatBubble/>
+ <SiteFooter/>
 </main>;}

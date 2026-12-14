@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero,WA} from '../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero,WA} from '../components/chrome';
 export const metadata={title:'Contato | LIVE Idiomas',description:'Escola 100% online. Nosso melhor canal de atendimento é o WhatsApp: +55 (61) 9 8311.3011.'};
 export default function Page(){return <main>
  <SiteHeader active="Contato"/>
@@ -10,5 +10,5 @@ export default function Page(){return <main>
    <div className="tCard"><div className="tRole">Instagram</div><h2 style={{fontSize:26,margin:'14px 0'}}>@liveidiomas</h2><p>Acompanhe conteúdo, bastidores das aulas e novidades da escola.</p><div style={{marginTop:24}}><a className="btn outline dark" href="https://instagram.com/liveidiomas" target="_blank" rel="noreferrer">SEGUIR <span>◆</span></a></div></div>
   </div>
  </div>
- <SiteFooter/><ChatBubble/>
+ <SiteFooter/>
 </main>;}

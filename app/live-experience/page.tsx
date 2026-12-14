@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero} from '../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero} from '../components/chrome';
 export const metadata={title:'LIVE Experience | LIVE Idiomas',description:'O grupo gratuito de inglês no WhatsApp: prática real, conteúdo semanal e desafios guiados.'};
 const JOIN='https://chat.whatsapp.com/LJgaJ0PbGiy3uRQTJeXxhF';
 export default function Page(){return <main>
@@ -13,5 +13,5 @@ export default function Page(){return <main>
   </div>
   <div style={{marginTop:40}}><a className="btn solid" href={JOIN} target="_blank" rel="noreferrer">ENTRAR NO LIVE EXPERIENCE <span>◆</span></a></div>
  </div>
- <SiteFooter/><ChatBubble/>
+ <SiteFooter/>
 </main>;}

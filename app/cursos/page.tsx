@@ -1,4 +1,4 @@
-import {SiteHeader,SiteFooter,ChatBubble,InnerHero,Faq,WA} from '../components/chrome';
+import {SiteHeader,SiteFooter,InnerHero,Faq,WA} from '../components/chrome';
 export const metadata={title:'Cursos | LIVE Idiomas',description:'Inglês inovador e eficiente que acelera o aprendizado. LIVE Regular, Custom, Fluent e Português para Estrangeiros.'};
 const ROWS=[
  ['LIVE Regular','Aulas online ao vivo pelo Google Meet, em turmas. Uma aula semanal de 2 horas ou duas aulas semanais de 1 hora, com foco em conversação.','/live-regular'],
@@ -21,5 +21,5 @@ export default function Page(){return <main>
   <Faq/>
   <div style={{marginTop:36}}><a className="btn solid" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a></div>
  </div>
- <SiteFooter/><ChatBubble/>
+ <SiteFooter/>
 </main>;}
