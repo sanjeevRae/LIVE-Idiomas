@@ -1,7 +1,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--ink:#232b30;--slate:#23485e;--steel:#5b7e94;--pale:#f1f5f5;--orange:#e9874f;--line:#d7e1e6}
-html{scroll-behavior:smooth}
-body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--pale);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--pale);-webkit-font-smoothing:antialiased}
 a{text-decoration:none;color:inherit}
 button{font:inherit;background:none;border:0;cursor:pointer;color:inherit}
 main{overflow:hidden}
@@ -55,7 +55,8 @@ header.expanded .navSubs{opacity:1;pointer-events:auto}
 .reveal span{transition:color .2s linear}
 .materials{padding:72px 40px 76px}
 .panel{background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(35,72,94,.06)}
-.accPanel{margin-top:72px;padding:64px 54px 54px;display:grid;grid-template-columns:802px 800px;justify-content:space-between;gap:60px;min-height:830px}
+.accPanel{margin-top:72px;padding:64px 54px 54px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;min-height:0;width:100%}
+.accList,.deskDetail,.accDetail,.point>div{min-width:0}
 .accRow{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:21px 0;font-size:24px;font-weight:400;color:var(--ink);border-bottom:1px solid var(--line)}
 .accRow.active{font-weight:700;border-bottom-color:#8fa9b8}
 .circle{flex:none;width:30px;height:30px;border:1px solid #a9bfcb;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:300;color:#6d8a9c;margin-left:20px}
@@ -81,7 +82,7 @@ header.expanded .navSubs{opacity:1;pointer-events:auto}
 .industryRows a:hover .disc{background:var(--orange);border-color:var(--orange)}
 /* about */
 .aboutWrap{padding:40px 40px 100px}
-.aboutPanel{padding:76px 90px;display:grid;grid-template-columns:616px 1fr;gap:110px;min-height:555px}
+.aboutPanel{padding:76px 90px;display:grid;grid-template-columns:minmax(0,616px) minmax(0,1fr);gap:80px;min-height:0;width:100%}
 .aboutLeft .reveal{margin-top:22px}
 .aboutBtns{display:flex;gap:16px;margin-top:56px}
 .aboutRight{display:flex;flex-direction:column;gap:36px;padding-top:4px}
@@ -91,7 +92,7 @@ header.expanded .navSubs{opacity:1;pointer-events:auto}
 footer{background:linear-gradient(180deg,#e9874f 1%,#c1d5df 11%,#37607e 39%,#1e201f 73%);color:#fff}
 .footerCta{text-align:center;padding:224px 24px 128px}
 .footerCta h2{font-size:75px;font-weight:400;letter-spacing:-.02em;margin-bottom:36px}
-.footerGrid{max-width:1600px;margin:0 auto;padding:0 77px;display:grid;grid-template-columns:1fr 210px 200px 160px;gap:40px}
+.footerGrid{max-width:1600px;margin:0 auto;padding:0 77px;display:grid;grid-template-columns:minmax(0,1fr) 210px 200px 160px;gap:40px}
 .footerMark{width:80px;height:80px;color:#fff}
 .fLabel{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.3em;color:rgba(255,255,255,.5);margin-bottom:28px}
 .fText{white-space:nowrap;font-size:18px;font-weight:300;line-height:1.5;color:rgba(255,255,255,.92)}
@@ -99,7 +100,8 @@ footer{background:linear-gradient(180deg,#e9874f 1%,#c1d5df 11%,#37607e 39%,#1e2
 .footerGrid a:hover{color:var(--orange)}
 .footerBase{max-width:1600px;margin:0 auto;padding:110px 77px 64px;display:flex;justify-content:space-between;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.28em;color:rgba(255,255,255,.55)}
 .baseLinks{display:flex;gap:36px}
-@media(max-width:1500px){.accPanel{grid-template-columns:1fr 1fr;gap:60px}.aboutPanel{grid-template-columns:1fr 1fr;gap:60px}.industryRows{width:46%}}
+@media(max-width:1500px){.aboutPanel{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}.industryRows{width:46%}}
+@media(max-width:1250px){.heroInner{padding:140px 40px 72px}.hero h1{font-size:64px}.heroSide{width:380px}.headerInner{padding:34px 40px 0}.deskNav{gap:30px}.industry h2{left:44px;font-size:64px}.industryRows{right:44px}.footerGrid{grid-template-columns:minmax(0,1fr) 180px 170px 140px;padding:0 40px}.footerBase{padding:80px 40px 56px}.fText{white-space:normal}}
 @media(max-width:900px){
  header{height:84px}header.expanded{height:84px;background:transparent;color:#fff}
  .headerInner{padding:24px 16px 0;align-items:center}

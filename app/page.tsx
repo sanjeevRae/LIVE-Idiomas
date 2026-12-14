@@ -76,7 +76,7 @@ export default function Page(){
     <div className={"accList "+(tapped?"tapped":"")}>
      {COURSES.map((c,i)=><div key={c.name} className="accItem">
        <button className={'accRow '+(active===i?'active':'')} onClick={()=>{setActive(i);setTapped(true)}}>
-        <span><span style={{fontFamily:"'Space Mono',monospace",fontSize:13,letterSpacing:'.2em',color:'var(--orange)',marginRight:16}}>0{i+1}</span>{c.objective}</span>
+        <span>{c.objective}</span>
         <span className="circle"><span className="deskIcon">{active===i?'×':'+'}</span><span className="mobIcon">{tapped&&active===i?'×':'+'}</span></span>
        </button>
        {tapped&&active===i&&<div className="mobileDetail">{detail(c)}</div>}
@@ -94,9 +94,9 @@ export default function Page(){
      <div className="pillars">{['Interação real','Relevância','Segurança emocional','Consciência linguística','Consistência'].map(p=><span key={p}>{p}</span>)}</div>
    </div>
    <div className="steps">
-    <div className="step"><div className="stepNum">01</div><h3>Conversação desde o início</h3><p>Imersão controlada: você aprende em situações reais e do cotidiano, seguindo as fases naturais de aprendizado, sem foco exclusivo em regras gramaticais.</p></div>
-    <div className="step"><div className="stepNum">02</div><h3>Aulas ao vivo, do seu jeito</h3><p>Turmas em grupo, aulas particulares ou conversas guiadas. Cada turma respeita o seu momento, o seu ritmo e os seus objetivos.</p></div>
-    <div className="step"><div className="stepNum">03</div><h3>Acompanhamento até a fluência</h3><p>Atendimento personalizado e acompanhamento contínuo para explorar o seu potencial e alcançar o próximo nível de fluência, com confiança.</p></div>
+    <div className="step"><h3>Conversação desde o início</h3><p>Imersão controlada: você aprende em situações reais e do cotidiano, seguindo as fases naturais de aprendizado, sem foco exclusivo em regras gramaticais.</p></div>
+    <div className="step"><h3>Aulas ao vivo, do seu jeito</h3><p>Turmas em grupo, aulas particulares ou conversas guiadas. Cada turma respeita o seu momento, o seu ritmo e os seus objetivos.</p></div>
+    <div className="step"><h3>Acompanhamento até a fluência</h3><p>Atendimento personalizado e acompanhamento contínuo para explorar o seu potencial e alcançar o próximo nível de fluência, com confiança.</p></div>
    </div>
   </section>
 
