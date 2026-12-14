@@ -308,3 +308,14 @@ main{padding-top:77px}
 .aos{opacity:0;transform:translateY(18px);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1)}
 .aos-in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.aos{opacity:1;transform:none;transition:none}}
+.aos{transform:translateY(26px) scale(.985);filter:blur(3px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1),filter .65s ease}
+.aos-in{opacity:1;transform:none;filter:none}
+.blogCard,.tCard,.courseCard{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+.blogCard:hover,.tCard:hover,.courseCard:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(16,27,77,.14)}
+.blogImg,.igTile img{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.blogCard:hover .blogImg,.igTile:hover img{transform:scale(1.045)}
+.igTile{overflow:hidden}
+.btn,.navCta{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn:hover,.navCta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,101,34,.32)}
+.btn:active,.navCta:active{transform:translateY(0) scale(.98)}
+@media(prefers-reduced-motion:reduce){.aos{filter:none}.blogCard:hover,.tCard:hover,.courseCard:hover,.btn:hover,.navCta:hover{transform:none}}
