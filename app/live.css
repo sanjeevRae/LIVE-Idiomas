@@ -153,3 +153,14 @@ footer{background:var(--ink)}
 .igLogin{display:block;padding:18px 20px 22px;border-top:1px solid #efefef;font-size:16px;color:#737373}
 .igLogin span{color:#0095f6}
 @media(max-width:900px){.igScroll{max-height:380px;font-size:16px}}
+/* Gemini exact-match fixes */
+.igCard{border:1px solid #dbdbdb;border-radius:4px}
+.igScroll{max-height:360px;font-size:16px;line-height:1.45;padding:18px 12px 18px 20px;scrollbar-width:auto;scrollbar-color:#a8a8a8 #f1f1f1}
+.igScroll::-webkit-scrollbar{width:14px}.igScroll::-webkit-scrollbar-track{background:#f1f1f1}.igScroll::-webkit-scrollbar-thumb{background:#a8a8a8;border-radius:8px;border:3px solid #f1f1f1}
+.igCaption .igAvatarImg{width:32px;height:32px}
+.igCaption{gap:12px}.igCaption>div{gap:14px}
+.igStack{width:46px;height:40px}.igStackBack{width:30px;height:30px}.igStackFront{width:32px;height:32px}
+.igActions{gap:16px;padding-top:14px}.igActions svg{width:24px;height:24px}.igCount{margin-left:-10px;font-size:15px}
+.igDateExact{font-size:12.5px;padding-top:8px}
+.igLogin{font-size:14.5px;padding:16px 20px 20px}.igLogin span{font-weight:600}
+@media(max-width:900px){.igScroll{max-height:320px}}
