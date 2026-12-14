@@ -216,3 +216,7 @@ footer .logoImg{filter:brightness(0) invert(1)}
 .tFoot{gap:16px}
 .tName{font-size:16.5px}
 .tRole{font-size:11px;letter-spacing:.22em;margin-top:3px}
+.tAvatar{width:36px;height:36px}
+.tFoot{gap:12px}
+.tName{font-size:14px}
+.tRole{font-size:9.5px;letter-spacing:.18em;margin-top:2px}
