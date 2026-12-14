@@ -229,3 +229,4 @@ footer .logoImg{filter:brightness(0) invert(1)}
 .tAvatar{width:64px;height:64px;background:#dde3ee;color:#5f6b82}
 .tName{font-size:19px}
 .tRole{font-size:14px;letter-spacing:.12em}
+@media(min-width:901px){.hero picture img{object-position:center 15%}}
