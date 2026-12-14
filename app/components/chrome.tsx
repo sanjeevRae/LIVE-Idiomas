@@ -3,7 +3,7 @@ import {useEffect,useRef,useState} from 'react';
 
 export const WA='https://wa.me/5561983113011';
 export function Logo(){
- return <span className="logoText">LIVE <em>Idiomas</em></span>;
+ return <img className="logoImg" src="/logo.svg" alt="LIVE Idiomas"/>;
 }
 export const NAV=[
  {label:'Cursos',href:'/cursos',subs:[['LIVE Regular','/live-regular'],['LIVE Custom','/live-custom'],['LIVE Fluent','/live-fluent'],['Português para Estrangeiros','/live-portugues'],['LIVE Experience','/live-experience']]},

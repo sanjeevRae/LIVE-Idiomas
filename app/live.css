@@ -183,3 +183,8 @@ footer{background:var(--ink)}
 .faqAnswer{max-width:900px}
 .secWrap{padding-left:77px;padding-right:77px}
 @media(max-width:900px){.secWrap{padding-left:20px;padding-right:20px}}
+.logoImg{height:42px;width:auto;display:block}
+.darkLogo .logoImg{filter:brightness(0) invert(1)}
+footer .logoImg{filter:brightness(0) invert(1)}
+.logoImg{height:54px}
+@media(max-width:900px){.logoImg{height:42px}}
