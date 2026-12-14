@@ -129,20 +129,35 @@ export default function Page(){
     </div>
     <div className="igSide">
      <div className="igHead">
-      <span className="igAvatar">LIVE</span>
-      <div className="igWho"><b>liveidiomas</b><span>LIVE Idiomas | Inglês de conversação</span></div>
-      <a className="igFollow" href="https://www.instagram.com/liveidiomas" target="_blank" rel="noreferrer">Seguir</a>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img className="igAvatarImg" src="/images/ig-avatar.jpg?v=2" alt="LIVE Idiomas"/>
+      <div className="igWho"><b>liveidiomas <span className="igFollowing">• Following</span></b><span>Original audio</span></div>
+      <span className="igDots">•••</span>
      </div>
      <div className="igBody">
-      <p><b>liveidiomas</b> Tudo começou com um pedido... 💛</p>
-      <p>Em 2016, o Alexandre voltou ao Brasil depois de mais de 2 anos fora. E várias pessoas pediram: “me ensina inglês?”</p>
-      <p>Desde então, a LIVE ajuda alunos a viver o inglês na prática: conversação desde a primeira aula, turmas reduzidas, aulas ao vivo e acompanhamento personalizado.</p>
-      <p>Desde 2018, também ensinamos português para equipes de embaixadas. Confiança que atravessa fronteiras.</p>
-      <p className="igTags">#inglesdeconversacao #liveidiomas #fluencia</p>
+      <div className="igCaption">
+       {/* eslint-disable-next-line @next/next/no-img-element */}
+       <img className="igAvatarImg" src="/images/ig-avatar.jpg?v=2" alt=""/>
+       <div>
+        <p><b>liveidiomas</b> <span className="igTime">51w</span></p>
+        <p>Tudo começou com um pedido... 💛</p>
+        <p>(E não, não foi o “me passa a senha do Wi-Fi” 😂)</p>
+        <p>Em 2016, o Alexandre voltou ao Brasil depois de mais de 2 anos fora. E várias pessoas pediram: “me ensina inglês?”</p>
+        <p>Desde então, a LIVE ajuda alunos a viver o inglês na prática: conversação desde a primeira aula, turmas reduzidas e acompanhamento personalizado, do básico à fluência.</p>
+        <p>Desde 2018, também ensinamos português para equipes de embaixadas.</p>
+        <p className="igTags">#InglêsDeConversação #LIVEIdiomas #Fluência #InglêsOnline</p>
+       </div>
+      </div>
      </div>
-     <div className="igActions"><span>♡</span><span>💬</span><span>↗</span><span className="igSave">🔖</span></div>
-     <p className="igMeta">778 publicações · 1.155 seguidores · desde 2016</p>
-     <a className="btn solid igCta" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a>
+     <div className="igActions">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M12 21s-7.5-4.6-9.7-9.2C.7 8.4 2.6 5 6 5c2 0 3.4 1.1 6 3.6C14.6 6.1 16 5 18 5c3.4 0 5.3 3.4 3.7 6.8C19.5 16.4 12 21 12 21Z"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12Z"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+      <svg className="igSave" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M6 3h12v18l-6-4.5L6 21V3Z"/></svg>
+     </div>
+     <p className="igLikes">Liked by <b>dani.silva__</b> and <b>others</b></p>
+     <p className="igDate">April 22</p>
+     <div className="igComment"><span>☺</span><span>Add a comment...</span></div>
     </div>
    </div>
    <p className="igMore">Mais da LIVE no Instagram</p>
