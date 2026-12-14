@@ -274,3 +274,6 @@ header.nav-top{transform:translateY(0);opacity:1;box-shadow:none}
 header{position:fixed;top:0;left:0;right:0}
 main{padding-top:77px}
 @media(max-width:1100px){main{padding-top:64px}}
+.langToggle{gap:0;padding:4px;border:0;border-radius:999px;background:#101418}
+.langToggle button{padding:7px 20px;border-radius:999px;font-size:15px;font-weight:600;color:#fff;cursor:pointer;transition:background .25s,color .25s}
+.langToggle button.langOn{background:#3d9b35;color:#fff}
