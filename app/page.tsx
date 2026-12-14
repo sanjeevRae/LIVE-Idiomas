@@ -128,12 +128,7 @@ export default function Page(){
     <div className="igMain">
      {playing?
       <>
-       <div className="igEmbedWrap">
-        <blockquote className="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/liveidiomas/reel/DfRsdRACp4q/" data-instgrm-version="14">
-         <a href="https://www.instagram.com/liveidiomas/reel/DfRsdRACp4q/" target="_blank" rel="noreferrer">Ver este vídeo no Instagram</a>
-        </blockquote>
-       </div>
-       <button className="igPause" onClick={()=>setPlaying(false)} aria-label="Pausar vídeo">❚❚</button>
+       <video className="igVideo" src="/video/live-reel.mp4" poster="/images/ig-thumb.png" autoPlay controls playsInline onClick={e=>{const v=e.currentTarget;v.paused?v.play():v.pause();}}/>
       </>:
       <button className="igThumb" onClick={()=>setPlaying(true)} aria-label="Assistir ao vídeo da LIVE Idiomas">
        {/* eslint-disable-next-line @next/next/no-img-element */}
