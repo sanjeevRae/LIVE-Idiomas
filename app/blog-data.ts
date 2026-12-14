@@ -1,3 +1,4 @@
+export const POST_IMAGES:Record<string,string>={'n3-o-professor-no-aprendizado-de-idiomas':'/images/blog/teacher.jpg','aprender-um-idioma-e-muito-mais-que-estudar-a-experiencia-cultural-e-imersiva':'/images/blog/culture.jpg','a-importancia-da-imersao-controlada-no-aprendizado-de-idiomas':'/images/blog/immersion.jpg','curso-portugues-como-comunicar':'/images/blog/brazil.jpg','portuguese-foreigners-how-learn':'/images/blog/portuguese.jpg'};
 export const POSTS=[
  {
   "slug": "n3-o-professor-no-aprendizado-de-idiomas",
