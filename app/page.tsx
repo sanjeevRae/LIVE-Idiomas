@@ -1,5 +1,5 @@
 'use client';
-import {useState} from 'react';
+import {useEffect,useRef,useState} from 'react';
 import {SiteHeader,SiteFooter,ChatBubble,Reveal,Faq,WA} from './components/chrome';
 
 // TODO (image phase): hero image and dark-panel video are temporary placeholders from the design base.
@@ -36,6 +36,10 @@ const TESTIMONIALS=[
 
 export default function Page(){
  const [active,setActive]=useState(0); const [tapped,setTapped]=useState(true); const [playing,setPlaying]=useState(false);
+ useEffect(()=>{if(!playing)return;const w=window as any;
+  if(w.instgrm){w.instgrm.Embeds.process();return;}
+  const sc=document.createElement('script');sc.src='https://www.instagram.com/embed.js';sc.async=true;
+  sc.onload=()=>w.instgrm&&w.instgrm.Embeds.process();document.body.appendChild(sc);},[playing]);
  const m=COURSES[active];
  const detail=(c:typeof COURSES[0])=><div className="accDetail" key={c.name}>
    {c.points.map(([t,d])=><div className="point" key={t}><span className="diamond">◆</span><div><h3>{t}</h3><p>{d}</p></div></div>)}
@@ -124,7 +128,11 @@ export default function Page(){
     <div className="igMain">
      {playing?
       <>
-       <iframe className="igFrame" src="https://www.instagram.com/reel/DfRsdRACp4q/embed/" title="LIVE Idiomas no Instagram" allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen/>
+       <div className="igEmbedWrap">
+        <blockquote className="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/liveidiomas/reel/DfRsdRACp4q/" data-instgrm-version="14">
+         <a href="https://www.instagram.com/liveidiomas/reel/DfRsdRACp4q/" target="_blank" rel="noreferrer">Ver este vídeo no Instagram</a>
+        </blockquote>
+       </div>
        <button className="igPause" onClick={()=>setPlaying(false)} aria-label="Pausar vídeo">❚❚</button>
       </>:
       <button className="igThumb" onClick={()=>setPlaying(true)} aria-label="Assistir ao vídeo da LIVE Idiomas">
@@ -172,9 +180,9 @@ export default function Page(){
     </div>
    </div>
    <p className="igMore">Mais da LIVE no Instagram</p>
-   <div className="igGrid">
-    {[['/images/ig-tile1.jpg','Viver o inglês','Alunos que destravaram a fala'],['/images/ig-tile2.jpg','Família Bilíngue','Inglês leve e diário em casa'],['/images/ig-tile3.jpg','Escambo de Línguas','Encontro intercultural da LIVE']].map(([src,t,d])=>
-     <a className="igTile" key={t} href="https://www.instagram.com/liveidiomas" target="_blank" rel="noreferrer">
+   <div className="igGrid igGrid4">
+    {[['/images/ig-post1.png','Viver o inglês','O que mudou depois que eles começaram','https://www.instagram.com/liveidiomas/p/DaoDBq2GRDR/'],['/images/ig-post2.png','Família Bilíngue','Inglês leve, natural e diário','https://www.instagram.com/liveidiomas/p/DRmuEW4EXJw/'],['/images/ig-post3.png','Escambo de Línguas','O encontro intercultural da LIVE','https://www.instagram.com/liveidiomas/p/Dgk74wtG7BA/'],['/images/ig-post4.png','Família Bilíngue','Eu cresci na igreja do pastor americano','https://www.instagram.com/sahraamaral/reel/Df2AKX7h1F_/']].map(([src,t,d,h])=>
+     <a className="igTile" key={h} href={h} target="_blank" rel="noreferrer">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={src} alt={t}/><span className="igTileText"><b>{t}</b><small>{d}</small></span>
      </a>)}

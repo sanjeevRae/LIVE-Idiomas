@@ -171,3 +171,8 @@ footer{background:var(--ink)}
 .igFrame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .igPause{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:14px;display:grid;place-items:center;z-index:2}
 @media(max-width:900px){.igPlayCenter{width:68px;height:68px;font-size:23px}}
+.igGrid4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.igGrid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.igEmbedWrap{position:absolute;inset:0;overflow:auto;background:#fff;display:flex;justify-content:center}
+.igEmbedWrap .instagram-media{width:100%!important;max-width:100%!important;margin:0!important}
+.igPause{top:auto;bottom:16px;right:16px}
