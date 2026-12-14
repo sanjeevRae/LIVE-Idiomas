@@ -281,3 +281,7 @@ main{padding-top:77px}
 .langToggle button{color:rgba(255,255,255,.72);padding:6px 18px}
 .langToggle button:hover{color:#fff}
 .langToggle button.langOn{background:#f26522;color:#fff;box-shadow:0 2px 8px rgba(242,101,34,.45)}
+.langToggle{background:#eef0f4;box-shadow:inset 0 0 0 1px #dde1ea}
+.langToggle button{color:#7b8499}
+.langToggle button:hover{color:#2A3EF4}
+.langToggle button.langOn{background:#2A3EF4;color:#fff;box-shadow:0 2px 8px rgba(42,62,244,.35)}
