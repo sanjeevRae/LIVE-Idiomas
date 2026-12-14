@@ -28,7 +28,7 @@ export function SiteHeader({active=''}:{active?:string}){
     <nav className="deskNav" onMouseEnter={()=>setExpanded(true)}>
      {NAV.map((n,i)=><div className="navCol" key={n.label} onMouseEnter={()=>setHover(i)}>
        <a className={'navTop '+(hover===i?'hovered ':'')+(active===n.label?'activeNav':'')} href={n.href}>{n.label}{n.subs.length>0&&<svg className="navChevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>}</a>
-       <div className="navSubs">{n.subs.map(([s,h],j)=><a key={s} href={h}>{i===0&&NAV_ICONS[j]}<span>{s}</span></a>)}</div>
+       {n.subs.length>0&&<div className="navSubs">{n.subs.map(([s,h],j)=><a key={s} href={h}>{i===0&&NAV_ICONS[j]}<span>{s}</span></a>)}</div>}
      </div>)}
      <div className="headerCta">
        <span className="langToggle" aria-label="Idioma"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" strokeWidth="1.7"/></svg><b>PT</b><i>|</i>EN</span>

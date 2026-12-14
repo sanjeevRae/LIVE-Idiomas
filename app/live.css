@@ -263,3 +263,8 @@ header,header.expanded{height:auto;min-height:0}
 .navCol:hover .navSubs{display:flex}
 header{overflow:visible}
 .navSubs{pointer-events:auto;z-index:70}
+.headerInner{padding-top:8px;padding-bottom:8px}
+.logoImg{height:40px}
+.navTop{padding:8px 16px}
+.langToggle{padding:8px 16px}
+.headerCta .btn{padding:11px 22px}
