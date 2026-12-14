@@ -271,3 +271,6 @@ header{transition:transform .45s cubic-bezier(.22,1,.36,1),opacity .35s ease,box
 header.nav-hide{transform:translateY(-110%);opacity:0;pointer-events:none}
 header.nav-show{transform:translateY(0);opacity:1;box-shadow:0 10px 34px rgba(16,27,77,.14)}
 header.nav-top{transform:translateY(0);opacity:1;box-shadow:none}
+header{position:fixed;top:0;left:0;right:0}
+main{padding-top:77px}
+@media(max-width:1100px){main{padding-top:64px}}
