@@ -4,7 +4,7 @@ import {SiteHeader,SiteFooter,Reveal,Faq,WA} from './components/chrome';
 
 // TODO (image phase): hero image and dark-panel video are temporary placeholders from the design base.
 const HERO='/images/ig-thumb.png';
-const VIDEO='/video/live-reel.mp4';
+const VIDEO='https://res.cloudinary.com/po8ts8cv/video/upload/v1797239085/Tudo_come%C3%A7ou_com_um_pedido_E_n%C3%A3o_n%C3%A3o_foi_o_pedido_de_casamento_Em_2016_o_Alexandre_voltou.mp4';
 const POSTER='/images/ig-thumb.png';
 
 const COURSES=[
@@ -124,7 +124,7 @@ export default function Page(){
     <div className="igMain">
      {playing?
       <>
-       <video className="igVideo" src="/video/live-reel.mp4" poster="/images/ig-thumb.png" autoPlay controls playsInline onClick={e=>{const v=e.currentTarget;v.paused?v.play():v.pause();}}/>
+       <video className="igVideo" src="https://res.cloudinary.com/po8ts8cv/video/upload/v1797239085/Tudo_come%C3%A7ou_com_um_pedido_E_n%C3%A3o_n%C3%A3o_foi_o_pedido_de_casamento_Em_2016_o_Alexandre_voltou.mp4" poster="/images/ig-thumb.png" autoPlay controls playsInline onClick={e=>{const v=e.currentTarget;v.paused?v.play():v.pause();}}/>
       </>:
       <button className="igThumb" onClick={()=>setPlaying(true)} aria-label="Assistir ao vídeo da LIVE Idiomas">
        {/* eslint-disable-next-line @next/next/no-img-element */}
