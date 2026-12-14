@@ -183,10 +183,16 @@ export default function Page(){
   <section className="secWrap" style={{paddingTop:8}}>
    <div className="secHead">
      <p className="eyebrow">DEPOIMENTOS</p>
-     <Reveal text="Experiências reais de quem estuda na LIVE."/>
+     <Reveal text="Experiências reais de quem estuda na LIVE."/><p className="secSub">Histórias de alunos de verdade compartilhando suas conquistas</p>
    </div>
    <div className="cards3">
-    {TESTIMONIALS.map(([q,n,r])=><div className="tCard" key={n}><p>“{q}”</p><div className="tName">{n}</div><div className="tRole">{r}</div></div>)}
+    {TESTIMONIALS.map(([q,n,r])=><div className="tCard" key={n}>
+      <div className="tQuote">“</div><p>"{q}"</p>
+      <div className="tFoot">
+       <span className="tAvatar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" strokeWidth="1.8"/><path d="M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg></span>
+       <span className="tWho"><span className="tName">{n}</span><span className="tRole">{r.toUpperCase()}</span></span>
+       <span className="tPill">{n==='Francisco Alisson'?'Nível Midway':r}</span>
+      </div></div>)}
    </div>
   </section>
 

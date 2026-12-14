@@ -202,3 +202,13 @@ footer .logoImg{filter:brightness(0) invert(1)}
 .newsForm button{padding:12px 18px;border:0;border-radius:8px;background:var(--orange);color:#fff;font-size:14px;font-weight:600;cursor:pointer}
 .newsOk{font-size:14px;color:#7ee2a8}
 @media(max-width:900px){.footerGrid{padding:0 20px}.footerBase{padding-left:20px;padding-right:20px}}
+.secSub{margin:14px 0 0;font-size:16px;color:#5b6478}
+.tCard{display:flex;flex-direction:column;background:#fff;border:1px solid #e3e7f0;border-radius:14px;padding:26px 26px 22px;box-shadow:0 1px 2px rgba(16,27,77,.04)}
+.tQuote{font-size:34px;line-height:.6;color:#c3cbdd;font-weight:700;margin-bottom:14px}
+.tCard p{margin:0;font-size:14.5px;line-height:1.65;color:#232a3d}
+.tFoot{margin-top:auto;padding-top:26px;display:flex;align-items:center;gap:12px}
+.tAvatar{flex:none;width:38px;height:38px;border-radius:50%;background:#e7ebf4;color:#7b8499;display:flex;align-items:center;justify-content:center}
+.tWho{display:flex;flex-direction:column;gap:2px}
+.tName{font-size:14.5px;font-weight:700;color:#141a2e}
+.tRole{font-size:10px;letter-spacing:.18em;color:#8a92a6}
+.tPill{margin-left:auto;padding:5px 12px;border-radius:999px;background:#f1f4fa;font-size:11.5px;color:#5b6478;white-space:nowrap}
