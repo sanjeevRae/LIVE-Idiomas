@@ -35,7 +35,7 @@ const TESTIMONIALS=[
 ];
 
 export default function Page(){
- const [active,setActive]=useState(0); const [tapped,setTapped]=useState(true);
+ const [active,setActive]=useState(0); const [tapped,setTapped]=useState(true); const [playing,setPlaying]=useState(false);
  const m=COURSES[active];
  const detail=(c:typeof COURSES[0])=><div className="accDetail" key={c.name}>
    {c.points.map(([t,d])=><div className="point" key={t}><span className="diamond">◆</span><div><h3>{t}</h3><p>{d}</p></div></div>)}
@@ -122,10 +122,17 @@ export default function Page(){
    </div>
    <div className="igCard">
     <div className="igMain">
-     {/* eslint-disable-next-line @next/next/no-img-element */}
-     <img src="/images/ig-main.jpg" alt="Alexandre e a equipe LIVE Idiomas"/>
-     <span className="igPlay">▶</span>
-     <span className="igCaptionBar">Tudo começou com um pedido.</span>
+     {playing?
+      <>
+       <iframe className="igFrame" src="https://www.instagram.com/reel/DfRsdRACp4q/embed/" title="LIVE Idiomas no Instagram" allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen/>
+       <button className="igPause" onClick={()=>setPlaying(false)} aria-label="Pausar vídeo">❚❚</button>
+      </>:
+      <button className="igThumb" onClick={()=>setPlaying(true)} aria-label="Assistir ao vídeo da LIVE Idiomas">
+       {/* eslint-disable-next-line @next/next/no-img-element */}
+       <img src="/images/ig-thumb.png" alt="Alexandre e a equipe LIVE Idiomas"/>
+       <span className="igPlayCenter">▶</span>
+       <span className="igCaptionBar">Tudo começou com um pedido.</span>
+      </button>}
     </div>
     <div className="igSide">
      <div className="igHead">

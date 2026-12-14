@@ -164,3 +164,10 @@ footer{background:var(--ink)}
 .igDateExact{font-size:12.5px;padding-top:8px}
 .igLogin{font-size:14.5px;padding:16px 20px 20px}.igLogin span{font-weight:600}
 @media(max-width:900px){.igScroll{max-height:320px}}
+.igThumb{position:absolute;inset:0;width:100%;height:100%;padding:0;display:block;cursor:pointer}
+.igThumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.igPlayCenter{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:rgba(16,27,77,.82);color:#fff;display:grid;place-items:center;font-size:28px;padding-left:6px;box-shadow:0 14px 40px rgba(0,0,0,.35);transition:transform .25s,background .25s}
+.igThumb:hover .igPlayCenter{transform:translate(-50%,-50%) scale(1.07);background:var(--orange)}
+.igFrame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.igPause{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:14px;display:grid;place-items:center;z-index:2}
+@media(max-width:900px){.igPlayCenter{width:68px;height:68px;font-size:23px}}
