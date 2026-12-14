@@ -4,7 +4,7 @@ import {SiteHeader,SiteFooter,Reveal,Faq,WA} from './components/chrome';
 
 // TODO (image phase): hero image and dark-panel video are temporary placeholders from the design base.
 const HERO='/images/ig-thumb.png';
-const VIDEO='/video/test1.mp4';
+const VIDEO='https://res.cloudinary.com/po8ts8cv/video/upload/v1797242904/test1.mp4';
 const POSTER='/images/ig-thumb.png';
 
 const COURSES=[
