@@ -21,8 +21,16 @@ const NAV_ICONS=[
 export function SiteHeader({active=''}:{active?:string}){
  const [expanded,setExpanded]=useState(false); const [hover,setHover]=useState(-1);
  const [menu,setMenu]=useState(false);
+ const [navState,setNavState]=useState('top');
+ useEffect(()=>{let last=window.scrollY;
+  const on=()=>{const y=window.scrollY;
+   if(y<80)setNavState('top');
+   else if(y<last-4)setNavState('show');
+   else if(y>last+4)setNavState('hide');
+   last=y;};
+  addEventListener('scroll',on,{passive:true});return()=>removeEventListener('scroll',on);},[]);
  return <>
-  <header className={expanded?'expanded':''} onMouseLeave={()=>{setExpanded(false);setHover(-1)}}>
+  <header className={(expanded?'expanded ':'')+'nav-'+navState} onMouseLeave={()=>{setExpanded(false);setHover(-1)}}>
    <div className="headerInner">
     <a className="logo" href="/" aria-label="LIVE Idiomas — início"><Logo/></a>
     <nav className="deskNav" onMouseEnter={()=>setExpanded(true)}>

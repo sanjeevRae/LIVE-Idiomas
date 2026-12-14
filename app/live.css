@@ -267,3 +267,7 @@ header{overflow:visible}
 .navTop{padding:8px 16px}
 .langToggle{padding:8px 16px}
 .headerCta .btn{padding:11px 22px}
+header{transition:transform .45s cubic-bezier(.22,1,.36,1),opacity .35s ease,box-shadow .35s ease;will-change:transform,opacity}
+header.nav-hide{transform:translateY(-110%);opacity:0;pointer-events:none}
+header.nav-show{transform:translateY(0);opacity:1;box-shadow:0 10px 34px rgba(16,27,77,.14)}
+header.nav-top{transform:translateY(0);opacity:1;box-shadow:none}
