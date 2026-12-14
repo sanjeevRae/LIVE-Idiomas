@@ -114,17 +114,44 @@ export default function Page(){
    </div>
   </section>
 
-  <section className="secWrap">
+  <section className="secWrap igSection">
    <div className="secHead">
-     <p className="eyebrow">PROFESSORES</p>
-     <Reveal text="Quem aprende com a gente, recomenda."/>
-     <p>Professores experientes que guiam a conversa de forma descontraída e dinâmica, com feedback e acompanhamento personalizado.</p>
+     <p className="eyebrow">POR QUE A LIVE</p>
+     <Reveal text="Why choose LIVE Idiomas?"/>
+     <p>Inglês online com foco em conversação. Fale desde a primeira aula, com pessoas de todo o mundo, do básico à fluência.</p>
    </div>
-   <div className="cards3" style={{gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))'}}>
-    {[['Mich','Professora de inglês'],['Thaís','Professora de inglês']].map(([n,r])=><div className="teacherCard" key={n}>
-      <div className="teacherPhoto">FOTO E BIO — PLACEHOLDER</div>
-      <h3 style={{fontSize:24}}>{n}</h3><div className="tRole">{r}</div>
-    </div>)}
+   <div className="igCard">
+    <div className="igMain">
+     {/* eslint-disable-next-line @next/next/no-img-element */}
+     <img src="/images/ig-main.jpg" alt="Alexandre e a equipe LIVE Idiomas"/>
+     <span className="igPlay">▶</span>
+     <span className="igCaptionBar">Tudo começou com um pedido.</span>
+    </div>
+    <div className="igSide">
+     <div className="igHead">
+      <span className="igAvatar">LIVE</span>
+      <div className="igWho"><b>liveidiomas</b><span>LIVE Idiomas | Inglês de conversação</span></div>
+      <a className="igFollow" href="https://www.instagram.com/liveidiomas" target="_blank" rel="noreferrer">Seguir</a>
+     </div>
+     <div className="igBody">
+      <p><b>liveidiomas</b> Tudo começou com um pedido... 💛</p>
+      <p>Em 2016, o Alexandre voltou ao Brasil depois de mais de 2 anos fora. E várias pessoas pediram: “me ensina inglês?”</p>
+      <p>Desde então, a LIVE ajuda alunos a viver o inglês na prática: conversação desde a primeira aula, turmas reduzidas, aulas ao vivo e acompanhamento personalizado.</p>
+      <p>Desde 2018, também ensinamos português para equipes de embaixadas. Confiança que atravessa fronteiras.</p>
+      <p className="igTags">#inglesdeconversacao #liveidiomas #fluencia</p>
+     </div>
+     <div className="igActions"><span>♡</span><span>💬</span><span>↗</span><span className="igSave">🔖</span></div>
+     <p className="igMeta">778 publicações · 1.155 seguidores · desde 2016</p>
+     <a className="btn solid igCta" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a>
+    </div>
+   </div>
+   <p className="igMore">Mais da LIVE no Instagram</p>
+   <div className="igGrid">
+    {[['/images/ig-tile1.jpg','Viver o inglês','Alunos que destravaram a fala'],['/images/ig-tile2.jpg','Família Bilíngue','Inglês leve e diário em casa'],['/images/ig-tile3.jpg','Escambo de Línguas','Encontro intercultural da LIVE']].map(([src,t,d])=>
+     <a className="igTile" key={t} href="https://www.instagram.com/liveidiomas" target="_blank" rel="noreferrer">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt={t}/><span className="igTileText"><b>{t}</b><small>{d}</small></span>
+     </a>)}
    </div>
   </section>
 
