@@ -1,0 +1,76 @@
+/* Materials section (local study clone) */
+.matHero{min-height:626px;display:flex;align-items:flex-end;color:#fff;position:relative}
+.matHeroInner{width:100%;max-width:1446px;margin:0 auto;padding:170px 0 84px}
+.matHero h1{font-size:87px;line-height:.92;font-weight:400;letter-spacing:-.02em;max-width:900px}
+.matHeroRule{width:64px;height:1px;background:rgba(255,255,255,.75);margin-top:34px}
+.matEyebrow{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.32em;margin-bottom:22px;color:rgba(255,255,255,.85);text-transform:uppercase}
+.matEyebrow a:hover{color:var(--orange)}
+.matEyebrow .sep{opacity:.55;margin:0 10px}
+.matHeroL2{background:linear-gradient(180deg,#e9874f 1%,#c1d5df 11%,#37607e 39%,#1e201f 73%)}
+.matHeroL3{background:var(--pale);color:var(--ink)}
+.matHeroL3 .matEyebrow{color:#46586b}
+.matHeroL3 .matHeroRule{background:var(--orange)}
+/* listing */
+.matListingWrap{background:linear-gradient(180deg,#dcebf2 0%,#c3d9e5 14%,#87a9bc 34%,#3d637e 58%,#232b30 100%)}
+.matListingWrap .matHero h1{max-width:620px}
+.matCards{padding:68px 40px 16px;display:flex;flex-direction:column;gap:16px}
+.matCard{background:#fff;border-radius:12px;padding:68px 140px 132px 161px;position:relative;display:block;transition:box-shadow .3s,transform .3s}
+.matCard:hover{box-shadow:0 18px 50px rgba(20,40,55,.25)}
+.matCardNum{position:absolute;left:80px;top:82px;font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.18em;color:#37607e;transition:color .3s}
+.matCard:hover .matCardNum{color:var(--orange)}
+.matCard h3{font-size:48px;line-height:1.1;font-weight:700;letter-spacing:-.02em;color:#33566e}
+.matCard p{font-size:18px;line-height:1.4;font-weight:400;color:var(--ink);margin-top:12px;max-width:512px}
+.matCardArrow{position:absolute;right:80px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:1px solid #b9ccd6;border-radius:50%;display:grid;place-items:center;font-size:9px;color:#37607e;transition:background .3s,border-color .3s,color .3s}
+.matCard:hover .matCardArrow{background:var(--orange);border-color:var(--orange);color:#fff}
+/* detail */
+.matIntro{padding:68px 0}
+.matIntroGrid{display:grid;grid-template-columns:420px 1fr;gap:64px;align-items:center}
+.matIntroImg{background:#fff;border-radius:12px;overflow:hidden;aspect-ratio:1}
+.matIntroImg img{width:100%;height:100%;object-fit:cover;display:block}
+.matParas p{font-size:18px;line-height:1.4;font-weight:400;color:var(--ink)}
+.matParas p+p{margin-top:24px}
+.matIntroText{max-width:768px;margin:0 auto}
+.matGridSec{padding:68px 0}
+.matGridSec .matParas{max-width:672px;margin-top:20px}
+.matGrid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:36px 20px;margin-top:70px}
+.matGrid li{border-top:1px solid #c3d3dc;padding-top:12px;min-height:46px;font-size:18px;line-height:1.4;font-weight:700;color:#37607e}
+.matCentered{padding:68px 0}
+.matCenteredInner{max-width:768px;margin:0 auto}
+.matCentered h2{font-size:48px;line-height:1.12;font-weight:400;letter-spacing:-.02em;color:var(--ink)}
+.matCentered .matParas{margin-top:24px}
+/* split panel */
+.matSplitWrap{padding:0 40px 68px}
+.matSplit{display:grid;grid-template-columns:1fr 1fr;min-height:688px;border-radius:12px;overflow:hidden}
+.matSplitWhite{background:#fff;padding:100px 60px;display:flex;flex-direction:column}
+.matSplitWhite h3{font-size:38px;line-height:1.15;font-weight:700;letter-spacing:-.01em;color:#33566e}
+.matSplitWhite .matParas{margin-top:auto;padding-top:60px}
+.matSplitWhite .matParas p{font-weight:300}
+.matSplitGrad{background:linear-gradient(180deg,#c1d5df 0%,#37607e 38%,#2c4354 62%,#232b30 88%);color:#fff;padding:100px 60px;display:flex;align-items:center}
+.matSplitGrad ul{list-style:none}
+.matSplitGrad li{font-size:32px;line-height:1.12;font-weight:300;letter-spacing:-.01em;margin-bottom:24px}
+.matSplitGrad li:last-child{margin-bottom:0}
+@media(max-width:1500px){.matHeroInner{padding-left:40px;padding-right:40px}}
+@media(max-width:900px){
+ .matHero{min-height:253px}
+ .matHeroInner{padding:118px 16px 40px}
+ .matHero h1{font-size:48px;line-height:.95}
+ .matHeroRule{margin-top:22px;width:48px}
+ .matEyebrow{font-size:11px;letter-spacing:.26em;line-height:1.9;margin-bottom:16px}
+ .matCards{padding:16px 16px 16px}
+ .matCard{padding:36px 28px 88px}
+ .matCardNum{position:static;display:block;margin-bottom:30px}
+ .matCard h3{font-size:32px}
+ .matCardArrow{right:28px;top:auto;bottom:28px;transform:none}
+ .matIntro{padding:41px 0 44px}
+ .matIntroGrid{grid-template-columns:1fr;gap:40px}
+ .matGridSec,.matCentered{padding:44px 0}
+ .matGrid{grid-template-columns:1fr;margin-top:48px}
+ .matCentered h2{font-size:32px}
+ .matSplitWrap{padding:0 16px 44px}
+ .matSplit{grid-template-columns:1fr;min-height:0}
+ .matSplitWhite{order:1;padding:40px 32px}
+ .matSplitWhite h3{font-size:20px;line-height:1.2}
+ .matSplitWhite .matParas{margin-top:32px;padding-top:0}
+ .matSplitGrad{order:2;padding:40px 32px}
+ .matSplitGrad li{font-size:20px;margin-bottom:14px}
+}
