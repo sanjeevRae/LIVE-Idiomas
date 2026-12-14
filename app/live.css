@@ -302,3 +302,4 @@ main{padding-top:77px}
 .articleImg{object-position:center 18%}
 .articleImg{max-width:860px;height:460px;margin-left:auto;margin-right:auto;object-position:center 25%}
 @media(max-width:900px){.articleImg{height:320px}}
+.articleImg{margin-left:0;margin-right:0}
