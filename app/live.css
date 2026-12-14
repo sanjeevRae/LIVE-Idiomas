@@ -140,3 +140,16 @@ footer{background:var(--ink)}
 .igComment{display:flex;gap:14px;align-items:center;padding:16px 20px;font-size:14.5px;color:#737373}
 .igComment span:first-child{font-size:24px;color:#262626}
 @media(max-width:900px){.igSection{padding-left:16px;padding-right:16px}}
+/* exact IG card v2 */
+.igStack{position:relative;flex:none;width:52px;height:46px}
+.igStackBack{position:absolute;top:0;right:0;width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:32% 18%}
+.igStackFront{position:absolute;left:0;bottom:0;width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff}
+.igAnd{font-weight:400}
+.igHead .igWho b{font-size:16px}.igHead .igWho span{font-size:14px;color:#262626}
+.igScroll{overflow-y:auto;max-height:430px;scrollbar-width:thin;scrollbar-color:#c7c7c7 transparent;font-size:17px;line-height:1.5}
+.igScroll::-webkit-scrollbar{width:8px}.igScroll::-webkit-scrollbar-thumb{background:#c7c7c7;border-radius:8px}
+.igCount{font-size:16px;margin-left:-10px;color:#262626}
+.igDateExact{border-bottom:0;padding-bottom:18px;font-size:14px}
+.igLogin{display:block;padding:18px 20px 22px;border-top:1px solid #efefef;font-size:16px;color:#737373}
+.igLogin span{color:#0095f6}
+@media(max-width:900px){.igScroll{max-height:380px;font-size:16px}}
