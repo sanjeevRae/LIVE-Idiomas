@@ -46,7 +46,7 @@ export function SiteFooter({cta=true}:{cta?:boolean}){
  return <footer>
    {cta&&<div className="footerCta"><h2>Pronto para começar?</h2>
      <div className="heroBtns" style={{justifyContent:'center'}}>
-       <a className="btn white" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a>
+       <a className="btn solid" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a>
        <a className="btn outline light" href="/cursos">VER CURSOS <span>◆</span></a>
      </div></div>}
    <div className="footerGrid">
@@ -71,7 +71,7 @@ export function Reveal({text,className='',as='h2'}:{text:string,className?:strin
  const ref=useRef<any>(null); const [p,setP]=useState(0);
  useEffect(()=>{const on=()=>{const el=ref.current;if(!el)return;const r=el.getBoundingClientRect();setP(Math.min(1,Math.max(0,(innerHeight*0.92-r.top)/(innerHeight*0.55))));};on();addEventListener('scroll',on,{passive:true});addEventListener('resize',on);return()=>{removeEventListener('scroll',on);removeEventListener('resize',on)}},[]);
  const words=text.split(' '); const Tag=as as any;
- return <Tag ref={ref} className={`reveal ${className}`}>{words.map((w,i)=>{const t=Math.min(1,Math.max(0,p*words.length-i));return <span key={i} style={{color:`rgba(16,27,77,${0.28+0.72*t})`}}>{w}{i<words.length-1?' ':''}</span>})}</Tag>;
+ return <Tag ref={ref} className={`reveal ${className}`}>{words.map((w,i)=>{const t=Math.min(1,Math.max(0,p*words.length-i));return <span key={i} style={{color:`rgba(16,27,77,${0.55+0.45*t})`}}>{w}{i<words.length-1?' ':''}</span>})}</Tag>;
 }
 export function InnerHero({title,eyebrow,lead}:{title:string,eyebrow?:string,lead?:string}){
  return <section className="innerHero">
@@ -96,7 +96,7 @@ export const FAQ=[
 export function Faq(){
  const [open,setOpen]=useState(0);
  return <div className="faqList">{FAQ.map(([q,a],i)=><div className="faqItem" key={q}>
-   <button className="faqQ" onClick={()=>setOpen(open===i?-1:i)} aria-expanded={open===i}><span>{q}</span><span className="circle">{open===i?'×':'+'}</span></button>
+   <button className="faqQ" onClick={()=>setOpen(open===i?-1:i)} aria-expanded={open===i}><span>{q}</span><span className="circle">{open===i?'−':'+'}</span></button>
    {open===i&&<p className="faqA">{a}</p>}
  </div>)}</div>;
 }

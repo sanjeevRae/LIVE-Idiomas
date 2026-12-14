@@ -35,12 +35,12 @@ const TESTIMONIALS=[
 ];
 
 export default function Page(){
- const [active,setActive]=useState(0); const [tapped,setTapped]=useState(false);
+ const [active,setActive]=useState(0); const [tapped,setTapped]=useState(true);
  const m=COURSES[active];
  const detail=(c:typeof COURSES[0])=><div className="accDetail" key={c.name}>
    {c.points.map(([t,d])=><div className="point" key={t}><span className="diamond">◆</span><div><h3>{t}</h3><p>{d}</p></div></div>)}
    <div className="accButtons" style={{marginTop:40}}>
-     <a className="btn blue" href={c.href}>{c.name.toUpperCase()} <span>◆</span></a>
+     <a className="btn solid" href={c.href}>{c.name.toUpperCase()} <span>◆</span></a>
      <a className="btn outline dark" href="/cursos">TODOS OS CURSOS <span>◆</span></a>
    </div>
  </div>;
@@ -65,8 +65,8 @@ export default function Page(){
   <div className="trustBar" aria-label="Prova social">
    <div><div className="trustNum">2016</div><div className="trustLabel">Fundada em Brasília</div></div>
    <div><div className="trustNum">2018</div><div className="trustLabel">Português para embaixadas</div></div>
-   <div><div className="trustNum">100%</div><div className="trustLabel">Online, aulas ao vivo</div></div>
-   <div><div className="trustNum">Turmas</div><div className="trustLabel">Reduzidas, foco em conversação</div></div>
+   <div><div className="trustNum">100%</div><div className="trustLabel">Aulas ao vivo</div></div>
+   <div><div className="trustNum">Turmas</div><div className="trustLabel">Foco em conversação</div></div>
   </div>
 
   <section className="materials" id="cursos">
@@ -76,11 +76,12 @@ export default function Page(){
     <div className={"accList "+(tapped?"tapped":"")}>
      {COURSES.map((c,i)=><div key={c.name} className="accItem">
        <button className={'accRow '+(active===i?'active':'')} onClick={()=>{setActive(i);setTapped(true)}}>
-        <span>{c.objective}</span>
-        <span className="circle"><span className="deskIcon">{active===i?'×':'+'}</span><span className="mobIcon">{tapped&&active===i?'×':'+'}</span></span>
+        <span>{c.objective}{c.name.startsWith('Português')&&<span className="rowTag">Português para estrangeiros</span>}</span>
+        <span className="circle"><span className="deskIcon">{active===i?'−':'+'}</span><span className="mobIcon">{tapped&&active===i?'−':'+'}</span></span>
        </button>
        {tapped&&active===i&&<div className="mobileDetail">{detail(c)}</div>}
      </div>)}
+     <p className="accHelp">Não sabe qual formato combina com você? Fale com a gente no <a href={WA} target="_blank" rel="noreferrer">WhatsApp</a> e a gente indica o caminho certo para o seu momento.</p>
     </div>
     <div className="deskDetail">{detail(m)}</div>
    </div>
