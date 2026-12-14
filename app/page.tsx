@@ -3,9 +3,9 @@ import {useEffect,useRef,useState} from 'react';
 import {SiteHeader,SiteFooter,ChatBubble,Reveal,Faq,WA} from './components/chrome';
 
 // TODO (image phase): hero image and dark-panel video are temporary placeholders from the design base.
-const HERO='https://admin.fmi-industries.com/wp-content/uploads/2026/06/7202cc474d26613f7e76999a560d47fba0d9b335-scaled.jpg';
-const VIDEO='https://admin.fmi-industries.com/wp-content/uploads/2026/06/SMALL_Cosmic-Perspective-rocket-launch-and-space-collection-740531-filmsupply.mp4';
-const POSTER='https://admin.fmi-industries.com/wp-content/uploads/2026/06/Footer.png';
+const HERO='/images/ig-thumb.png';
+const VIDEO='/video/live-reel.mp4';
+const POSTER='/images/ig-thumb.png';
 
 const COURSES=[
  {objective:'Quero consistência em grupo',name:'LIVE Regular',href:'/live-regular',points:[
@@ -36,10 +36,6 @@ const TESTIMONIALS=[
 
 export default function Page(){
  const [active,setActive]=useState(0); const [tapped,setTapped]=useState(true); const [playing,setPlaying]=useState(false);
- useEffect(()=>{if(!playing)return;const w=window as any;
-  if(w.instgrm){w.instgrm.Embeds.process();return;}
-  const sc=document.createElement('script');sc.src='https://www.instagram.com/embed.js';sc.async=true;
-  sc.onload=()=>w.instgrm&&w.instgrm.Embeds.process();document.body.appendChild(sc);},[playing]);
  const m=COURSES[active];
  const detail=(c:typeof COURSES[0])=><div className="accDetail" key={c.name}>
    {c.points.map(([t,d])=><div className="point" key={t}><span className="diamond">◆</span><div><h3>{t}</h3><p>{d}</p></div></div>)}

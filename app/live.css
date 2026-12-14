@@ -177,3 +177,9 @@ footer{background:var(--ink)}
 .igEmbedWrap .instagram-media{width:100%!important;max-width:100%!important;margin:0!important}
 .igPause{top:auto;bottom:16px;right:16px}
 .igVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+/* little fixes: testimonials + faq + how */
+.testiGrid{align-items:stretch}
+.testiGrid>*{display:flex;flex-direction:column}
+.faqAnswer{max-width:900px}
+.secWrap{padding-left:77px;padding-right:77px}
+@media(max-width:900px){.secWrap{padding-left:20px;padding-right:20px}}
