@@ -220,3 +220,5 @@ footer .logoImg{filter:brightness(0) invert(1)}
 .tFoot{gap:12px}
 .tName{font-size:14px}
 .tRole{font-size:9.5px;letter-spacing:.18em;margin-top:2px}
+.tFoot{flex-direction:row;flex-wrap:nowrap;align-items:center}
+.tWho{flex-direction:column;align-items:flex-start}
