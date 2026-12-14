@@ -298,3 +298,5 @@ main{padding-top:77px}
 .innerHeroImg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,27,77,.82) 0%,rgba(16,27,77,.55) 45%,rgba(16,27,77,.08) 75%)}
 .innerHeroImg .innerHeroInner{position:relative;z-index:1}
 @media(max-width:900px){.innerHeroBg{object-position:center 18%}.innerHeroImg::after{background:linear-gradient(180deg,rgba(16,27,77,.55),rgba(16,27,77,.82))}}
+.blogImg{object-position:center 18%}
+.articleImg{object-position:center 18%}
