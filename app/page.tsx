@@ -48,7 +48,7 @@ export default function Page(){
   <SiteHeader/>
   <section className="hero">
    {/* eslint-disable-next-line @next/next/no-img-element */}
-   <img src={HERO} alt=""/>
+   <picture><source media="(max-width:900px)" srcSet="/images/mobile.png"/><img src={HERO} alt=""/></picture>
    <div className="heroShade"/>
    <div className="heroInner">
     <h1>Use o inglês para<br/>ampliar sua presença<br/>no mundo</h1>

@@ -188,3 +188,4 @@ footer{background:var(--ink)}
 footer .logoImg{filter:brightness(0) invert(1)}
 .logoImg{height:54px}
 @media(max-width:900px){.logoImg{height:42px}}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
