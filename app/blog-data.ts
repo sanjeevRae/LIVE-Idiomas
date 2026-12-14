@@ -15,8 +15,7 @@ export const POSTS=[
    "Aprender um novo idioma pode ser um grande desafio, especialmente quando a abordagem se concentra exclusivamente na memorização de regras e vocabulário isolado. A imersão controlada, uma metodologia adotada pela LIVE Idiomas, permite que o aluno aprenda o idioma de forma prática e contextualizada desde",
    "Quando se trata de aprender um idioma, cada aluno possui uma jornada única, com necessidades, interesses e dificuldades próprias. Por isso, na LIVE Idiomas, o papel do professor vai além de apenas transmitir conteúdo. Ele atua como um guia, oferecendo um acompanhamento personalizado que respeita",
    "Aprenda Português no Brasil com um método focado em conversação, cultura e situações reais do dia a dia. Curso ideal para estrangeiros, expatriados e diplomatas que desejam falar com confiança. Matrículas abertas.",
-   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today.",
-   "MICROTRANSPLANTE CAPILAR COM REPARO CELULAR"
+   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today."
   ]
  },
  {
@@ -34,8 +33,7 @@ export const POSTS=[
    "Aprender um novo idioma pode ser um grande desafio, especialmente quando a abordagem se concentra exclusivamente na memorização de regras e vocabulário isolado. A imersão controlada, uma metodologia adotada pela LIVE Idiomas, permite que o aluno aprenda o idioma de forma prática e contextualizada desde",
    "Quando se trata de aprender um idioma, cada aluno possui uma jornada única, com necessidades, interesses e dificuldades próprias. Por isso, na LIVE Idiomas, o papel do professor vai além de apenas transmitir conteúdo. Ele atua como um guia, oferecendo um acompanhamento personalizado que respeita",
    "Aprenda Português no Brasil com um método focado em conversação, cultura e situações reais do dia a dia. Curso ideal para estrangeiros, expatriados e diplomatas que desejam falar com confiança. Matrículas abertas.",
-   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today.",
-   "MICROTRANSPLANTE CAPILAR COM REPARO CELULAR"
+   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today."
   ]
  },
  {
@@ -53,8 +51,7 @@ export const POSTS=[
    "Aprender um novo idioma pode ser um grande desafio, especialmente quando a abordagem se concentra exclusivamente na memorização de regras e vocabulário isolado. A imersão controlada, uma metodologia adotada pela LIVE Idiomas, permite que o aluno aprenda o idioma de forma prática e contextualizada desde",
    "Quando se trata de aprender um idioma, cada aluno possui uma jornada única, com necessidades, interesses e dificuldades próprias. Por isso, na LIVE Idiomas, o papel do professor vai além de apenas transmitir conteúdo. Ele atua como um guia, oferecendo um acompanhamento personalizado que respeita",
    "Aprenda Português no Brasil com um método focado em conversação, cultura e situações reais do dia a dia. Curso ideal para estrangeiros, expatriados e diplomatas que desejam falar com confiança. Matrículas abertas.",
-   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today.",
-   "MICROTRANSPLANTE CAPILAR COM REPARO CELULAR"
+   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today."
   ]
  },
  {
@@ -87,8 +84,7 @@ export const POSTS=[
    "Aprender um novo idioma pode ser um grande desafio, especialmente quando a abordagem se concentra exclusivamente na memorização de regras e vocabulário isolado. A imersão controlada, uma metodologia adotada pela LIVE Idiomas, permite que o aluno aprenda o idioma de forma prática e contextualizada desde",
    "Quando se trata de aprender um idioma, cada aluno possui uma jornada única, com necessidades, interesses e dificuldades próprias. Por isso, na LIVE Idiomas, o papel do professor vai além de apenas transmitir conteúdo. Ele atua como um guia, oferecendo um acompanhamento personalizado que respeita",
    "Aprenda Português no Brasil com um método focado em conversação, cultura e situações reais do dia a dia. Curso ideal para estrangeiros, expatriados e diplomatas que desejam falar com confiança. Matrículas abertas.",
-   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today.",
-   "MICROTRANSPLANTE CAPILAR COM REPARO CELULAR"
+   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today."
   ]
  },
  {
@@ -140,8 +136,7 @@ export const POSTS=[
    "Aprender um novo idioma pode ser um grande desafio, especialmente quando a abordagem se concentra exclusivamente na memorização de regras e vocabulário isolado. A imersão controlada, uma metodologia adotada pela LIVE Idiomas, permite que o aluno aprenda o idioma de forma prática e contextualizada desde",
    "Quando se trata de aprender um idioma, cada aluno possui uma jornada única, com necessidades, interesses e dificuldades próprias. Por isso, na LIVE Idiomas, o papel do professor vai além de apenas transmitir conteúdo. Ele atua como um guia, oferecendo um acompanhamento personalizado que respeita",
    "Aprenda Português no Brasil com um método focado em conversação, cultura e situações reais do dia a dia. Curso ideal para estrangeiros, expatriados e diplomatas que desejam falar com confiança. Matrículas abertas.",
-   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today.",
-   "MICROTRANSPLANTE CAPILAR COM REPARO CELULAR"
+   "Learn Portuguese in Brazil with a conversation-focused method that integrates culture and real daily situations. Ideal course for foreigners, expats, and diplomats who want to speak confidently. Enroll today."
   ]
  }
 ];

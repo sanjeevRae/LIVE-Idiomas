@@ -14,7 +14,7 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
   <InnerHero eyebrow={`Blog · ${post.author}${post.date?` · ${post.date}`:''}`} title={post.title}/>
   <div className="wrap">
    <img className="articleImg" src={POST_IMAGES[post.slug]} alt=""/><div className="prose">{post.blocks.map((b,i)=><p key={i}>{b}</p>)}</div>
-   <div style={{marginTop:48,display:'flex',gap:14,flexWrap:'wrap'}}>
+   <div style={{marginTop:48,display:'flex',gap:14,flexWrap:'wrap',maxWidth:860,marginLeft:'auto',marginRight:'auto'}}>
      <a className="btn solid" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a>
      <a className="btn outline dark" href="/blog">TODOS OS ARTIGOS <span>◆</span></a>
    </div>
