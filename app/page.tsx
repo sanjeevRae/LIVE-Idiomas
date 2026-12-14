@@ -189,9 +189,8 @@ export default function Page(){
     {TESTIMONIALS.map(([q,n,r])=><div className="tCard" key={n}>
       <div className="tQuote">“</div><p>"{q}"</p>
       <div className="tFoot">
-       <span className="tAvatar"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" strokeWidth="1.8"/><path d="M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg></span>
+       <span className="tAvatar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" strokeWidth="1.8"/><path d="M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg></span>
        <span className="tWho"><span className="tName">{n}</span><span className="tRole">{r.toUpperCase()}</span></span>
-       <span className="tPill">{n==='Francisco Alisson'?'Nível Midway':r}</span>
       </div></div>)}
    </div>
   </section>

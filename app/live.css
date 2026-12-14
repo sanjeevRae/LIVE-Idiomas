@@ -230,3 +230,8 @@ footer .logoImg{filter:brightness(0) invert(1)}
 .tName{font-size:19px}
 .tRole{font-size:14px;letter-spacing:.12em}
 @media(min-width:901px){.hero picture img{object-position:center 15%}}
+.tFoot{justify-content:flex-start;gap:14px}
+.tAvatar{width:44px;height:44px}
+.tName{font-size:16px;font-weight:600}
+.tRole{font-size:11px;letter-spacing:.16em;margin-top:1px}
+.tWho{gap:1px}
