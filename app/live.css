@@ -235,3 +235,31 @@ footer .logoImg{filter:brightness(0) invert(1)}
 .tName{font-size:16px;font-weight:600}
 .tRole{font-size:11px;letter-spacing:.16em;margin-top:1px}
 .tWho{gap:1px}
+/* navbar like reference */
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e6eaf2;z-index:60}
+header.expanded{background:#fff}
+.headerInner{padding:14px 48px;display:flex;align-items:center;gap:40px}
+.logoImg{height:46px}
+.deskNav{margin-left:auto;display:flex;align-items:center;gap:6px}
+.navCol{position:relative}
+.navTop{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;font-size:16.5px;font-weight:500;color:#141a2e;text-decoration:none}
+.navTop:hover,.navTop.hovered{background:#eef3ff;color:#2138f2}
+.navChevron{transition:transform .2s}
+.navTop.hovered .navChevron{transform:rotate(180deg)}
+.navSubs{position:absolute;top:calc(100% + 10px);left:0;min-width:280px;background:#fff;border:1px solid #e6eaf2;border-radius:14px;box-shadow:0 18px 44px rgba(16,27,77,.13);padding:8px;display:none;flex-direction:column}
+.navCol:hover .navSubs{display:flex}
+.navSubs a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;font-size:15.5px;color:#232a3d;text-decoration:none}
+.navSubs a:hover{background:#eef3ff;color:#141a2e}
+.navSubs svg{flex:none;color:#5b6478}
+.headerCta{display:flex;align-items:center;gap:18px;margin-left:14px}
+.langToggle{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #dfe4ee;border-radius:10px;font-size:15px;color:#141a2e;background:#fff}
+.langToggle b{color:#8a92a6;font-weight:500}
+.langToggle i{font-style:normal;color:#d3d9e6}
+.headerCta .btn{border-radius:10px;padding:14px 24px;font-family:inherit;letter-spacing:.04em;font-size:15px;font-weight:600}
+.hero{margin-top:0}
+@media(max-width:1100px){.headerInner{padding:12px 20px}.deskNav{display:none}}
+header,header.expanded{height:auto;min-height:0}
+.navSubs{opacity:1;visibility:visible;transform:none;height:auto}
+.navCol:hover .navSubs{display:flex}
+header{overflow:visible}
+.navSubs{pointer-events:auto;z-index:70}

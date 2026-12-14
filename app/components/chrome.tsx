@@ -11,6 +11,13 @@ export const NAV=[
  {label:'Blog',href:'/blog',subs:[]},
  {label:'Contato',href:'/contato',subs:[]},
 ];
+const NAV_ICONS=[
+ <svg key="i" width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" strokeWidth="1.7"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>,
+ <svg key="i" width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3.2" stroke="currentColor" strokeWidth="1.7"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>,
+ <svg key="i" width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/></svg>,
+ <svg key="i" width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" strokeWidth="1.7"/></svg>,
+ <svg key="i" width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/></svg>,
+];
 export function SiteHeader({active=''}:{active?:string}){
  const [expanded,setExpanded]=useState(false); const [hover,setHover]=useState(-1);
  const [menu,setMenu]=useState(false);
@@ -20,12 +27,12 @@ export function SiteHeader({active=''}:{active?:string}){
     <a className="logo" href="/" aria-label="LIVE Idiomas — início"><Logo/></a>
     <nav className="deskNav" onMouseEnter={()=>setExpanded(true)}>
      {NAV.map((n,i)=><div className="navCol" key={n.label} onMouseEnter={()=>setHover(i)}>
-       <a className={'navTop '+(hover===i?'hovered ':'')+(active===n.label?'activeNav':'')} href={n.href}>{n.label}{hover===i&&n.subs.length>0&&<span className="arrowNE"> ↗</span>}</a>
-       <div className="navSubs">{n.subs.map(([s,h])=><a key={s} href={h}>{s}</a>)}</div>
+       <a className={'navTop '+(hover===i?'hovered ':'')+(active===n.label?'activeNav':'')} href={n.href}>{n.label}{n.subs.length>0&&<svg className="navChevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>}</a>
+       <div className="navSubs">{n.subs.map(([s,h],j)=><a key={s} href={h}>{i===0&&NAV_ICONS[j]}<span>{s}</span></a>)}</div>
      </div>)}
      <div className="headerCta">
-       <span className="langToggle" aria-label="Idioma"><b>PT</b> | EN</span>
-       <a className="btn solid" href={WA} target="_blank" rel="noreferrer">AULA EXPERIMENTAL <span>◆</span></a>
+       <span className="langToggle" aria-label="Idioma"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" strokeWidth="1.7"/></svg><b>PT</b><i>|</i>EN</span>
+       <a className="btn solid" href={WA} target="_blank" rel="noreferrer">AULA EXPERIMENTAL <span>→</span></a>
      </div>
     </nav>
     <div className="mobBtns">
