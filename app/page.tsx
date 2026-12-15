@@ -3,7 +3,7 @@ import {useEffect,useRef,useState} from 'react';
 import {SiteHeader,SiteFooter,Reveal,Faq,WA} from './components/chrome';
 
 // TODO (image phase): hero image and dark-panel video are temporary placeholders from the design base.
-const HERO='https://res.cloudinary.com/po8ts8cv/image/upload/v1797246295/ig-thumbffdf.png';
+const HERO='/images/hero-desktop.png';
 const VIDEO='https://res.cloudinary.com/po8ts8cv/video/upload/v1797242904/test1.mp4';
 const POSTER='https://res.cloudinary.com/po8ts8cv/image/upload/v1797246295/ig-thumbffdf.png';
 
