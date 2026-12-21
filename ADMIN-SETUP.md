@@ -20,7 +20,7 @@ content. After these steps, the admin page edits the live website.
    - `DB_USER` = your MySQL user
    - `DB_PASSWORD` = your MySQL password
    - `DB_NAME` = your database name
-   - `AUTH_SECRET` = a long random secret text, only you know it
+   - `AUTH_SECRET` = a long random secret text, at least 32 characters, only you know it. Admin login stays locked without it
 
 10. In cPanel Terminal, go to the app folder and create your admin:
 
