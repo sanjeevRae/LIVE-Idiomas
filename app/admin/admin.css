@@ -1,0 +1,16 @@
+.adm{font-family:Manrope,system-ui,sans-serif;background:#f4f6fb;min-height:100vh;color:#101b4d}
+.admTop{background:#fff;border-bottom:1px solid #e3e7f0;padding:14px 28px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.admTop b{color:#2A3EF4}.admTop a{color:#101b4d;text-decoration:none;font-weight:600;font-size:14px}
+.admTop a:hover{color:#2A3EF4}.admWrap{max-width:980px;margin:0 auto;padding:32px 20px 70px}
+.adm h1{font-size:30px;margin:0 0 18px}.adm h2{font-size:20px;margin:30px 0 12px}
+.admCard{background:#fff;border:1px solid #e3e7f0;border-radius:14px;padding:22px;margin-bottom:16px}
+.adm label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px;color:#3c4666}
+.adm input[type=text],.adm input[type=email],.adm input[type=password],.adm input[type=number],.adm textarea{width:100%;padding:11px 13px;border:1px solid #cfd6e6;border-radius:9px;font:inherit;font-size:15px;box-sizing:border-box}
+.adm textarea{min-height:90px}.adm textarea.big{min-height:260px}
+.admBtn{background:#f26522;color:#fff;border:0;padding:11px 22px;border-radius:9px;font-weight:700;cursor:pointer;font-size:14px}
+.admBtn.blue{background:#2A3EF4}.admBtn.ghost{background:#eef0f4;color:#101b4d}.admBtn.danger{background:#d92d20}
+.admRow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.admMsg{background:#e8f7ee;border:1px solid #b7e4c7;padding:12px 16px;border-radius:10px;margin-bottom:16px}
+.admWarn{background:#fff4e5;border:1px solid #ffd8a8;padding:12px 16px;border-radius:10px;margin-bottom:16px}
+.adm table{width:100%;border-collapse:collapse}.adm td,.adm th{padding:10px;border-bottom:1px solid #e3e7f0;text-align:left;font-size:14px}
+.loginBox{max-width:400px;margin:9vh auto;background:#fff;border:1px solid #e3e7f0;border-radius:16px;padding:34px}

@@ -35,6 +35,9 @@ const TESTIMONIALS=[
 ];
 
 export default function Page(){
+ const [cms,setCms]=useState<any>(null);
+ useEffect(()=>{fetch('/api/public/content').then(r=>r.json()).then(setCms).catch(()=>{});},[]);
+ const C=cms?.content||{}; const testimonials=cms?.testimonials?.length?cms.testimonials.map((t:any)=>[t.quote,t.name,t.role]):TESTIMONIALS;
  const [active,setActive]=useState(0); const [tapped,setTapped]=useState(true); const [playing,setPlaying]=useState(false);
  const m=COURSES[active];
  const detail=(c:typeof COURSES[0])=><div className="accDetail" key={c.name}>
@@ -48,12 +51,12 @@ export default function Page(){
   <SiteHeader/>
   <section className="hero">
    {/* eslint-disable-next-line @next/next/no-img-element */}
-   <picture><source media="(max-width:900px)" srcSet="/images/mobile.png"/><img src={HERO} alt=""/></picture>
+   <picture><source media="(max-width:900px)" srcSet="/images/mobile.png"/><img src={C.hero_image||HERO} alt=""/></picture>
    <div className="heroShade"/>
    <div className="heroInner">
-    <h1>Use o inglês para<br/>ampliar sua presença<br/>no mundo</h1>
+    <h1>{C.hero_title||<>Use o inglês para<br/>ampliar sua presença<br/>no mundo</>}</h1>
     <div className="heroSide">
-     <p>Na LIVE Idiomas, você desenvolve inglês para agir, se conectar e conquistar oportunidades, não apenas para estudar.</p>
+     <p>{C.hero_text||'Na LIVE Idiomas, você desenvolve inglês para agir, se conectar e conquistar oportunidades, não apenas para estudar.'}</p>
      <div className="heroBtns">
        <a className="btn solid" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a>
        <a className="btn outline light" href="#cursos">VER CURSOS <span>◆</span></a>
@@ -186,7 +189,7 @@ export default function Page(){
      <Reveal text="Experiências reais de quem estuda na LIVE."/><p className="secSub">Histórias de alunos de verdade compartilhando suas conquistas</p>
    </div>
    <div className="cards3">
-    {TESTIMONIALS.map(([q,n,r])=><div className="tCard" key={n}>
+    {testimonials.map(([q,n,r]:any)=><div className="tCard" key={n}>
       <div className="tQuote">“</div><p>"{q}"</p>
       <div className="tFoot">
        <span className="tWho"><span className="tName">{n}</span><span className="tRole">{r.toUpperCase()}</span></span>

@@ -60,26 +60,29 @@ export function SiteHeader({active=''}:{active?:string}){
  </>;
 }
 export function SiteFooter({cta=true}:{cta?:boolean}){
- const [sub,setSub]=useState(false);
+ const [sub,setSub]=useState(''); const [cms,setCms]=useState<any>(null);
+ useEffect(()=>{fetch('/api/public/content').then(r=>r.json()).then(d=>setCms(d.content)).catch(()=>{});},[]);
+ const wa=cms?.whatsapp||WA;
  return <footer>
-   {cta&&<div className="footerCta"><h2>Pronto para começar?</h2>
+   {cta&&<div className="footerCta"><h2>{cms?.footer_cta||'Pronto para começar?'}</h2>
      <div className="heroBtns" style={{justifyContent:'center'}}>
        <a className="btn solid" href={WA} target="_blank" rel="noreferrer">AGENDE UMA AULA EXPERIMENTAL <span>◆</span></a>
        <a className="btn outline light" href="/cursos">VER CURSOS <span>◆</span></a>
      </div></div>}
    <div className="footerGrid">
     <div className="footerMark"><Logo/>
-     <p className="newsTitle">Assine a newsletter</p>
-     <p className="newsText">Dicas de inglês e novidades da LIVE, uma vez por semana.</p>
-     {sub?<p className="newsOk">Obrigado! Inscrição recebida.</p>:
-     <form className="newsForm" onSubmit={e=>{e.preventDefault();setSub(true);}}>
-      <input type="email" required placeholder="Seu e-mail" aria-label="Seu e-mail"/>
+     <p className="newsTitle">{cms?.newsletter_title||'Assine a newsletter'}</p>
+     <p className="newsText">{cms?.newsletter_text||'Dicas de inglês e novidades da LIVE, uma vez por semana.'}</p>
+     {sub==='ok'?<p className="newsOk">Obrigado! Inscrição recebida.</p>:
+     <form className="newsForm" onSubmit={async e=>{e.preventDefault();const email=new FormData(e.currentTarget).get('email');try{const r=await fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})});setSub(r.ok?'ok':'err');}catch{setSub('err');}}}>
+      <input type="email" name="email" required placeholder="Seu e-mail" aria-label="Seu e-mail"/>
       <button type="submit">Assinar</button>
      </form>}
+     {sub==='err'&&<p className="newsText">Não foi possível assinar agora. Tente novamente.</p>}
     </div>
     <div><p className="fLabel">CURSOS</p><a href="/live-regular">LIVE Regular</a><a href="/live-custom">LIVE Custom</a><a href="/live-fluent">LIVE Fluent</a><a href="/live-portugues">Português</a><a href="/live-experience">LIVE Experience</a></div>
     <div><p className="fLabel">LINKS ÚTEIS</p><a href="/">Home</a><a href="/cursos">Cursos</a><a href="/sobre">Sobre nós</a><a href="/blog">Blog</a><a href="/contato">Contato</a></div>
-    <div><p className="fLabel">CONTATO</p><a href={WA} target="_blank" rel="noreferrer">WhatsApp: 61 9 8311.3011</a><a href="mailto:contato@liveidiomas.com.br">contato@liveidiomas.com.br</a><a href="https://instagram.com/liveidiomas" target="_blank" rel="noreferrer">Instagram</a><p className="fText" style={{whiteSpace:'normal',fontSize:15}}>Escola 100% online</p></div>
+    <div><p className="fLabel">CONTATO</p><a href={wa} target="_blank" rel="noreferrer">{cms?.whatsapp_label||'WhatsApp: 61 9 8311.3011'}</a><a href={`mailto:${cms?.email||'contato@liveidiomas.com.br'}`}>{cms?.email||'contato@liveidiomas.com.br'}</a><a href={cms?.instagram||'https://instagram.com/liveidiomas'} target="_blank" rel="noreferrer">Instagram</a><p className="fText" style={{whiteSpace:'normal',fontSize:15}}>{cms?.footer_text||'Escola 100% online'}</p></div>
    </div>
    <div className="footerBase"><span>©2026 LIVE IDIOMAS — TODOS OS DIREITOS RESERVADOS</span><span className="baseLinks"><a href="/contato">CONTATO</a><a href="https://instagram.com/liveidiomas">INSTAGRAM</a></span></div>
   </footer>;

@@ -8,6 +8,7 @@
     "start": "next start -p 3210"
   },
   "dependencies": {
+    "mysql2": "^3.27.0",
     "next": "^16.0.0",
     "next-intl": "^4.17.2",
     "react": "^19.0.0",
